@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Diet Plan</title>
+    <style>
+        body { font-family: Arial, sans-serif; background-color: #f4f4f9; padding: 20px; }
+        h1 { color: #333; }
+        table { width: 60%; border-collapse: collapse; margin-top: 20px; }
+        th, td { border: 1px solid #ccc; padding: 10px; text-align: left; }
+        th { background-color: #e2e2e2; }
+    </style>
+</head>
+<body>
+    <h1>Daily Diet Plan</h1>
+    <table>
+        <tr>
+            <th>Meal</th>
+            <th>Menu</th>
+        </tr>
+        {% for item in diet_plan %}
+        <tr>
+            <td>{{ item.meal }}</td>
+            <td>{{ item.menu }}</td>
+        </tr>
+        {% endfor %}
+    </table>
+</body>
+</html>
